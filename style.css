@@ -1,0 +1,223 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  background: #fff;
+  scroll-behavior: smooth;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: #0a2e5d;
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  width: 100px; /* ou qualquer valor desejado */
+  height: auto;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffd700;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px;
+  background: linear-gradient(135deg, #f5f5f5, #e0e0e0);
+}
+
+.hero-text h1 {
+  font-size: 42px;
+  color: #ffffff;
+}
+
+.hero-text h2 {
+  font-size: 26px;
+  color: #caccca;
+}
+
+.hero-text p {
+  color: #caccca;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background: #0a2e5d;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: transform 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.hero {
+  position: relative;
+  width: auto;
+  min-height: 5vh; /* ocupa toda a altura da tela */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px;
+  background-image: url("/img/Imagem abstrata tecn.png");
+  background-size: cover; /* cobre toda a área */
+  background-position: center; /* centraliza a imagem */
+  background-repeat: no-repeat;
+}
+
+.hero-img img {
+  position: relative;
+  z-index: 1; /* garante que fique por cima do fundo */
+  max-width: 400px;
+  height: auto;
+}
+
+section {
+  padding: 60px 40px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1;
+  min-width: 200px;
+  padding: 20px;
+  background: #f5f5f5;
+  border-radius: 8px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.portfolio-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.portfolio-grid img {
+  width: 250px;
+  border-radius: 5px;
+  transition: transform 0.3s;
+}
+
+.portfolio-grid img:hover {
+  transform: scale(1.05);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 600px;
+  
+}
+
+#contato {
+  justify-content: center; /* Centraliza verticalmente */
+  text-align: center;
+  margin: 0 auto;
+  max-width: 600px; /* largura máxima */
+}
+
+input, textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  padding: 12px;
+  background: #0a2e5d;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #003366;
+}
+
+.social a {
+  margin-right: 15px;
+  color: #0a2e5d;
+  text-decoration: none;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #eee;
+}
+
+
+
+
+/* Animações */
+.fade-in {
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+.slide-in {
+  animation: slideIn 1.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+@keyframes slideIn {
+  from {transform: translateX(50px); opacity: 0;}
+  to {transform: translateX(0); opacity: 1;}
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-img {
+    margin-top: 20px;
+  }
+  .cards {
+    flex-direction: column;
+  }
+  .portfolio-grid {
+    justify-content: center;
+  }
+}
