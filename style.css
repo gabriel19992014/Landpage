@@ -84,7 +84,7 @@ nav a:hover {
   align-items: center;
   justify-content: space-between;
   padding: 40px;
-  background-image: url("/img/Imagem abstrata tecn.png");
+  background-image: url("./img/fundo.png"); /* caminho para a imagem de fundo */
   background-size: cover; /* cobre toda a área */
   background-position: center; /* centraliza a imagem */
   background-repeat: no-repeat;
@@ -182,9 +182,6 @@ footer {
   padding: 20px;
   background: #eee;
 }
-
-
-
 
 /* Animações */
 .fade-in {
